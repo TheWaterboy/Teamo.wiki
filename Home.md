@@ -8,5 +8,5 @@ Our goal is to attack the governance trilemma (social, capital and technological
 Governance is about values, at Teamo our value is creating richness and our core value is about sharing the pursuit of happiness, we strongly believe that the road of prosperity should be shared, cared and maintained with network rule that favor cooperation over competition. 
 
 ## Manifesto 
-
+`keyStore`
 
