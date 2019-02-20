@@ -8,6 +8,15 @@ Our goal is to attack the governance trilemma (social, capital and technological
 Governance is about values, at Teamo our value is creating richness and our core value is about sharing the pursuit of happiness, we strongly believe that the road of prosperity should be shared, cared and maintained with network rule that favor cooperation over competition. 
 
 ## Manifesto 
-Here the `[x]` command to be a great team player, if you feel to add a line, press` push & commit` 
-=>We don't do politic, this is not a politic movement and never it will be
+Here the `[x]` command to be a great team player, if you feel to add a line or two go for it! 
+=> We don't do politic, this is not a politic movement and never it will be.
+=> We scale bottom up, we start with the solution and after we look at the technology.
+=> We are inclusive, we favor cooperation over competition.
+=> We are respectful of other cultures.
+=> We are invested in people, only great people could build a good governance model.
+=> We practice logical positivism, we don't provide legal advice, but we will provide the watch, the GPS and the tracker.
+=> We challenge the status quo, the regulator is kindly invited, we are not again regulation, we want better regulation.
+=> We are thankful of other contribution, make sure they feel welcomed.
+=> We comment our code.         
+
 
