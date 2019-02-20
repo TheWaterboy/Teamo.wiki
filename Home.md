@@ -15,9 +15,10 @@ Here the `[x]` command to be a great team player, if you feel to add a line or t
 * We are respectful of other cultures.
 * We are invested in people, only great people could build a good governance model.
 * We practice logical positivism, we don't provide legal advice, but we will provide the watch, the GPS and the tracker.
-* We challenge the status quo, the regulator is kindly invited, we are not again regulation, we want better regulation.
-* We are thankful of other contribution, make sure they feel welcomed.
-* We comment on our code, don't be lazy.
+* We challenge the status quo, the regulator is kindly invited, we are not again regulation, actually we want better regulation.
+* We are thankful for other contribution, we have to do our best to make them feel welcome.
+* We comment on our code, do your best.
+* We think about the team first, after we look at the individual contribution.
          
 
 
