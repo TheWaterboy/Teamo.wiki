@@ -19,6 +19,7 @@ Here the `[x]` command to be a great team player, if you feel to add a line or t
 * We are thankful for other contribution, we have to do our best to make them feel welcome.
 * We comment on our code, do your best.
 * We think about the team first, after we look at the individual contribution.
+* We are all about team, team, team! 
          
 
 
