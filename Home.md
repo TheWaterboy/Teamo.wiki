@@ -21,5 +21,6 @@ Here the `[x]` command to be a great team player, if you feel to add a line or t
 * We think about the team first, after we look at the individual contribution.
 * We are all about team, team, team! 
          
-
+## Rule 
+We start from a humble beginning with no formal structure beyond the core contributor when more contributor will join the project we will put in place a formal structure to cover the need of the community. All payment going to a contributor is on the best effort basis with `i)`money available `ii)` market rate for the accomplished task. We expect good manner from all contributor, time is the precious asset any issue should be quickly addressed by the community. We start this collective to stay clear of any market speculation, we put our focus on the value we could bring for society via new technology and education.  
 
